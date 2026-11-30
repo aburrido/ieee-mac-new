@@ -15743,6 +15743,12 @@ E00000-EFFFFF     (base 16)		Shenzhen Xiangyou IoT Co.,Ltd.
 				Shenzhen  Guangdong  518000
 				CN
 
+0C-45-C6   (hex)		Freckle Technologies, Inc 
+900000-9FFFFF     (base 16)		Freckle Technologies, Inc 
+				277 Broadway STE 100
+				New York  NY  10007
+				US
+
 B8-4C-87   (hex)		Altronix , Corp
 A00000-AFFFFF     (base 16)		Altronix , Corp
 				140 58th St. Bldg A, Ste 2N
