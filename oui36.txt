@@ -8729,6 +8729,18 @@ DDC000-DDCFFF     (base 16)		MECT SRL
 				PIOVENE ROCCHETTE  VICENZA  36013
 				IT
 
+8C-1F-64   (hex)		Wicher Digital Technik Helmut Wicher e.K.
+403000-403FFF     (base 16)		Wicher Digital Technik Helmut Wicher e.K.
+				Am Hüttberg 38
+				Flörsbachtal  Hessen  63639
+				DE
+
+8C-1F-64   (hex)		Pneumax Spa
+325000-325FFF     (base 16)		Pneumax Spa
+				via cascina barbellina, 10
+				Lurano  Bergamo  24050
+				IT
+
 8C-1F-64   (hex)		Jacobs Technology, Inc.
 A98000-A98FFF     (base 16)		Jacobs Technology, Inc.
 				7765 Old Telegraph Road
@@ -17518,6 +17530,12 @@ A60000-A60FFF     (base 16)		Pneumax Spa
 				Einsteinstraße 32
 				Ottobrunn    85521
 				DE
+
+8C-1F-64   (hex)		Pneumax Spa
+EF3000-EF3FFF     (base 16)		Pneumax Spa
+				via cascina barbellina, 10
+				Lurano  Bergamo  24050
+				IT
 
 8C-1F-64   (hex)		Vision Systems Safety Tech
 E6F000-E6FFFF     (base 16)		Vision Systems Safety Tech
@@ -26311,6 +26329,12 @@ F00000-F00FFF     (base 16)		GVision Italia S.r.l.
 				Unit 5Adanac Park
 				southampton  Hampshire   SO16 0BT
 				GB
+
+8C-1F-64   (hex)		Breas Medical AB
+9EB000-9EBFFF     (base 16)		Breas Medical AB
+				Företagsvägen 1
+				Mölnlycke    SE-435 33
+				SE
 
 8C-1F-64   (hex)		Flow Power
 82B000-82BFFF     (base 16)		Flow Power

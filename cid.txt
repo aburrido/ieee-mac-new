@@ -1369,3 +1369,9 @@ BA592C                        (base 16)                     Guglielmo S.r.l.
                                                             B5-1201, Fulitaoyuan, Jiancaicheng east road,
                                                             Beijing    100096                            
                                                             CN                                           
+
+1A-63-3A                      (hex)                         VSORA                                        
+1A633A                        (base 16)                     VSORA                                        
+                                                            13 Rue Jeanne Braconnier                     
+                                                            MEUDON    92360                              
+                                                            FR                                           
