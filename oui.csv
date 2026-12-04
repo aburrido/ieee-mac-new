@@ -8186,6 +8186,9 @@ MA-L,3CEF11,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan
 MA-L,10AC64,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
 MA-L,AC8B32,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
 MA-L,18E4F3,Cisco Meraki,500 Terry A. Francois Blvd San Francisco  US 94158 
+MA-L,401233,"ZHEJIANG DAHUA TECHNOLOGYCO.,LTD","1st Floor, Building 1, No. 1399, Binxing Road, Changhe Street, Binjiang District Hangzhou City Zhejiang Province CN 311200 "
+MA-L,8454FD,Accton Technology Corporation USA,20 Mason Irvine CA US 92618 
+MA-L,64AFED,StorMagic Ltd,"The Quadrant, 2430/2440, Aztec West Bristol  GB BS32 4AQ "
 MA-L,00749C,"Ruijie Networks Co.,LTD","19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road Fuzhou Fujian CN 350002 "
 MA-L,000FEA,"GIGA-BYTE TECHNOLOGY CO.,LTD.","No.215,Nan-Ping Road,Ping-Jen City, Ping-Jen Taoyuan TW 324 "
 MA-L,38AD2B,Hitron Technologies. Inc,"No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C Hsin-chu Taiwan TW 300 "
@@ -16227,6 +16230,7 @@ MA-L,B0D4E6,TP-Link Systems Inc.,10 Mauchly  Irvine CA US 92618
 MA-L,100628,SPECTRA LOGIC,6285 Lookout RD  Boulder CO US 80301 
 MA-L,CCDF02,"Ruijie Networks Co.,LTD","Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 "
 MA-L,583879,"RICOH COMPANY, LTD.",Ricoh Technology Center 2-7-1 Izumi Ebina-shi Kanagawa JP 243-0460 
+MA-L,2C539D,Amazon Technologies Inc.,P.O Box 8102  Reno NV US 89507 
 MA-L,6C8720,"New H3C Technologies Co., Ltd","466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 "
 MA-L,0C8D7A,RADiflow,HaBarzel St 38 Tel-Aviv  IL 6971054 
 MA-L,FCA9F5,Xiaomi Communications Co Ltd,"#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road Beijing Haidian District CN 100085 "
@@ -24322,16 +24326,20 @@ MA-L,F4DE4D,"Nanjing Qinheng Microelectronics Co., Ltd.","No.18, Ningshuang Road
 MA-L,A4CBF6,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
 MA-L,D4E071,Hewlett Packard Enterprise,6280 America Center Dr San Jose CA US 95002 
 MA-L,18A6A4,Edifier International,"Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway Hong Kong  CN 070 "
-MA-L,D0ABDD,ProMik GmbH,Suedwestpark 100 Nuernberg Bayern DE 90449 
-MA-L,D85CFE,Hewlett Packard Enterprise,6280 America Center Dr San Jose CA US 95002 
-MA-L,34BCC3,TP-Link Systems Inc.,10 Mauchly  Irvine CA US 92618 
-MA-L,54C27D,"Shenzhen Skyworth Digital  Technology  CO., Ltd","4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 "
 MA-L,B44116,Espressif Inc.,"Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 "
 MA-L,84F03B,Espressif Systems (Singapore) Pte. Ltd,1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577 
+MA-L,34BCC3,TP-Link Systems Inc.,10 Mauchly  Irvine CA US 92618 
+MA-L,54C27D,"Shenzhen Skyworth Digital  Technology  CO., Ltd","4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 "
+MA-L,D0ABDD,ProMik GmbH,Suedwestpark 100 Nuernberg Bayern DE 90449 
+MA-L,D85CFE,Hewlett Packard Enterprise,6280 America Center Dr San Jose CA US 95002 
 MA-L,D0E775,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,A4FCE7,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
-MA-L,585327,Edgecore Americas Networking Corporation,20 Mason Irvine CA US 92618 
 MA-L,04C220,"Chengdu Ashining Technology Co.,Ltd.","Room 208, 2nd Floor, Bulding 1, No. 898 Baicao Road, High-Tech Zone, Chengdu Chengdu Sichuan CN 610097 "
+MA-L,585327,Edgecore Americas Networking Corporation,20 Mason Irvine CA US 92618 
+MA-L,38300A,"Mellanox Technologies, Inc.","350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 "
+MA-L,A8DC0F,"Mellanox Technologies, Inc.","350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 "
+MA-L,40DAF5,"Mellanox Technologies, Inc.","350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 "
+MA-L,0C93FD,Amazon Technologies Inc.,P.O Box 8102  Reno NV US 89507 
 MA-L,B00C9D,"Quectel Wireless Solutions Co.,Ltd.","7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District Shanghai  CN 200233 "
 MA-L,F0AB1F,zte corporation,"12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 "
 MA-L,7CB30A,zte corporation,"12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 "
@@ -35236,7 +35244,6 @@ MA-L,E47E66,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan
 MA-L,94DBDA,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
 MA-L,B01BD2,Le Shi Zhi Xin Electronic Technology (Tianjin) Limited,",Le Shi Building, No.105 Yaojiayuan Road,Chaoyang District,Beijing,China beijing beijing CN 100025 "
 MA-L,1C3ADE,"Samsung Electronics Co.,Ltd","129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 "
-MA-L,002360,"Lookit Technology Co., Ltd",FL 8 Seashore Mansion Shenzhen Guangdong CN 518100 
 MA-L,F462D0,"Not for Radio, LLC",425 Front St Lititz PA US 17543 
 MA-L,84002D,PEGATRON CORPORATION,"No. 76, Ligong St., Beitou, Taipei  TW 112 "
 MA-L,E4A1E6,"Alcatel-Lucent Shanghai Bell Co., Ltd","No. 389, Ningqiao Road, Pudong Jinqiao Shanghai  CN 201206 "
@@ -40609,3 +40616,5 @@ MA-L,240E1F,"Qingdao Hisense Mobile Communication Technology Co.,Ltd","218 Qianw
 MA-L,EC877C,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,5C2D4A,"Micro-Star INTL CO., LTD.","No.69, Lide St., Zhonghe Dist., New Taipei City TW 235 "
 MA-L,7C7A0B,Synaptics Incorporated.,1109 McKay Drive San Jose CA US 95131-1709 
+MA-L,54A2C2,"Mellanox Technologies, Inc.","350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 "
+MA-L,002360,"SHENZHEN ZHEREN TECHNOLOGY CO., LTD.","Unit 820Z3, Building A, International Chamber of Commerce Tower, No. 138 Fuhua 1st Road, Futian District Shenzhen Guangdong CN 518100 "
