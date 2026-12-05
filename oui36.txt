@@ -8723,12 +8723,6 @@ DDC000-DDCFFF     (base 16)		MECT SRL
 				ALPIGNANO    10091
 				IT
 
-8C-1F-64   (hex)		DEA SYSTEM SPA
-7C9000-7C9FFF     (base 16)		DEA SYSTEM SPA
-				VIA DELLA TECNICA 6
-				PIOVENE ROCCHETTE  VICENZA  36013
-				IT
-
 8C-1F-64   (hex)		Wicher Digital Technik Helmut Wicher e.K.
 403000-403FFF     (base 16)		Wicher Digital Technik Helmut Wicher e.K.
 				Am Hüttberg 38
@@ -8739,6 +8733,24 @@ DDC000-DDCFFF     (base 16)		MECT SRL
 325000-325FFF     (base 16)		Pneumax Spa
 				via cascina barbellina, 10
 				Lurano  Bergamo  24050
+				IT
+
+8C-1F-64   (hex)		Immutable Synergy
+EDE000-EDEFFF     (base 16)		Immutable Synergy
+				8A402 Alica Nagar, Lokhandwala Township, Kandivali East,
+				Mumbai  Maharashtra  400101
+				IN
+
+8C-1F-64   (hex)		Entron Technology (Shanghai) Inc.
+7AC000-7ACFFF     (base 16)		Entron Technology (Shanghai) Inc.
+				Room 406, 570 Shengxia Road, Pudong District, Shanghai, 201203, China
+				Shanghai    201203
+				CN
+
+8C-1F-64   (hex)		DEA SYSTEM SPA
+7C9000-7C9FFF     (base 16)		DEA SYSTEM SPA
+				VIA DELLA TECNICA 6
+				PIOVENE ROCCHETTE  VICENZA  36013
 				IT
 
 8C-1F-64   (hex)		Seisgadget Ltd.
@@ -17531,11 +17543,29 @@ A60000-A60FFF     (base 16)		Pneumax Spa
 				Lurano    24050
 				IT
 
+8C-1F-64   (hex)		Mobile Technologies Inc
+D6E000-D6EFFF     (base 16)		Mobile Technologies Inc
+				6850 NE Campus Way
+				Hillsboro    97124
+				US
+
+8C-1F-64   (hex)		Falco Systems LLC
+9B1000-9B1FFF     (base 16)		Falco Systems LLC
+				10, Bandery Str.
+				Ivano-Frankivsk  Kharkiv Oblast  76014
+				UA
+
 8C-1F-64   (hex)		Vites GmbH
 8B0000-8B0FFF     (base 16)		Vites GmbH
 				Einsteinstraße 32
 				Ottobrunn    85521
 				DE
+
+8C-1F-64   (hex)		I.S.A. - Altanova group srl
+EA9000-EA9FFF     (base 16)		I.S.A. - Altanova group srl
+				via Freguglia 2
+				Milano  MI  20122
+				IT
 
 8C-1F-64   (hex)		Pneumax Spa
 EF3000-EF3FFF     (base 16)		Pneumax Spa
@@ -17543,11 +17573,17 @@ EF3000-EF3FFF     (base 16)		Pneumax Spa
 				Lurano  Bergamo  24050
 				IT
 
-8C-1F-64   (hex)		I.S.A. - Altanova group srl
-EA9000-EA9FFF     (base 16)		I.S.A. - Altanova group srl
-				via Freguglia 2
-				Milano  MI  20122
-				IT
+8C-1F-64   (hex)		SRGNXT LLP
+A2A000-A2AFFF     (base 16)		SRGNXT LLP
+				Plot No 5, Aryabhatta Technology Park, Navanagar
+				Hubballi  Karnataka  580025
+				IN
+
+8C-1F-64   (hex)		YNERLAB
+87D000-87DFFF     (base 16)		YNERLAB
+				4, rue de la croix des rameaux
+				FEURS    42110
+				FR
 
 8C-1F-64   (hex)		Vision Systems Safety Tech
 E6F000-E6FFFF     (base 16)		Vision Systems Safety Tech
@@ -35122,6 +35158,12 @@ F5D000-F5DFFF     (base 16)		Clockwork Dog
 				1 RUE NICOLAS-JOSEPH CUGNOT, 35000
 				Rennes    35000
 				FR
+
+8C-1F-64   (hex)		Superb Optotronics Ltd.
+A37000-A37FFF     (base 16)		Superb Optotronics Ltd.
+				5th Floor, No. 5, Technology Road,
+				HSIN CHU CITY    30078
+				TW
 
 8C-1F-64   (hex)		Mobileye
 D63000-D63FFF     (base 16)		Mobileye
