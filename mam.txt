@@ -24002,10 +24002,10 @@ D00000-DFFFFF     (base 16)		Shenzhen Jingheng Digital Technology Co., Ltd.
 				seoul    06080
 				KR
 
-B0-C5-93   (hex)		Suzhou Inovance Automotive Co.,Ltd
-A00000-AFFFFF     (base 16)		Suzhou Inovance Automotive Co.,Ltd
-				No.52, Tian'eddang Road, Yuexi, Wuzhong District, Suzhou City
-				Suzhou  Jiangsu  215104
+B0-C5-93   (hex)		Shenzhen Macloud Intelligent Technology Co.,Ltd
+700000-7FFFFF     (base 16)		Shenzhen Macloud Intelligent Technology Co.,Ltd
+				8th Floor, Building 2, Jiuzhou (Shenzhen) Industrial Park, Tongren Road, Yutang Subdistrict, Guangming District, Shenzhen City
+				Shenzhen  Guangdong  518107
 				CN
 
 B0-C5-93   (hex)		Lens Technology (Xiangtan) Co.,Ltd
@@ -24014,10 +24014,10 @@ B0-C5-93   (hex)		Lens Technology (Xiangtan) Co.,Ltd
 				Xiangtan  Hunan  411100
 				CN
 
-B0-C5-93   (hex)		Shenzhen Macloud Intelligent Technology Co.,Ltd
-700000-7FFFFF     (base 16)		Shenzhen Macloud Intelligent Technology Co.,Ltd
-				8th Floor, Building 2, Jiuzhou (Shenzhen) Industrial Park, Tongren Road, Yutang Subdistrict, Guangming District, Shenzhen City
-				Shenzhen  Guangdong  518107
+B0-C5-93   (hex)		Suzhou Inovance Automotive Co.,Ltd
+A00000-AFFFFF     (base 16)		Suzhou Inovance Automotive Co.,Ltd
+				No.52, Tian'eddang Road, Yuexi, Wuzhong District, Suzhou City
+				Suzhou  Jiangsu  215104
 				CN
 
 B0-C5-93   (hex)		MB SRL
