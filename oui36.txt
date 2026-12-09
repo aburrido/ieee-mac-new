@@ -1478,12 +1478,6 @@ C1F000-C1FFFF     (base 16)		Esys Srl
 				HUNTSVILLE  AL  35808
 				US
 
-8C-1F-64   (hex)		Siemens Industry Software Inc.
-611000-611FFF     (base 16)		Siemens Industry Software Inc.
-				46871 Bayside Parkway
-				Fremont  CA  94538
-				US
-
 8C-1F-64   (hex)		Green Access Ltd
 878000-878FFF     (base 16)		Green Access Ltd
 				Unit 1 Kensworthgate  200-204 High Street South
@@ -8763,6 +8757,12 @@ EDE000-EDEFFF     (base 16)		Immutable Synergy
 0DB000-0DBFFF     (base 16)		GBS COMMUNICATIONS, LLC
 				10773 NW 58TH STREET, STE 712
 				DORAL  FL  33178
+				US
+
+8C-1F-64   (hex)		Siemens Industry Software Inc.
+611000-611FFF     (base 16)		Siemens Industry Software Inc.
+				46897 Bayside Parkway
+				Fremont  CA  94538
 				US
 
 8C-1F-64   (hex)		Jacobs Technology, Inc.
@@ -17590,6 +17590,12 @@ D6E000-D6EFFF     (base 16)		Mobile Technologies Inc
 				6850 NE Campus Way
 				Hillsboro    97124
 				US
+
+8C-1F-64   (hex)		Breas Medical AB
+39C000-39CFFF     (base 16)		Breas Medical AB
+				Företagsvägen 1
+				Mölnlycke    SE-435 33
+				SE
 
 8C-1F-64   (hex)		Vision Systems Safety Tech
 E6F000-E6FFFF     (base 16)		Vision Systems Safety Tech
@@ -39209,12 +39215,6 @@ D20000-D20FFF     (base 16)		Rheonics GmbH
 				Berlin  Berlin  10117
 				DE
 
-70-B3-D5   (hex)		Siemens Industry Software Inc.
-3FE000-3FEFFF     (base 16)		Siemens Industry Software Inc.
-				46871 Bayside Parkway
-				Fremont  CA  94538
-				US
-
 70-B3-D5   (hex)		Amphenol Advanced Sensors
 A9A000-A9AFFF     (base 16)		Amphenol Advanced Sensors
 				Amphenol Interconnect India Private Ltd, MAHAVEER TECHNO PARK  APIIC, Plot no.6, Survey No.64, Software Units layout, Hi-tech City, Madhapur,
@@ -43888,3 +43888,9 @@ CDE000-CDEFFF     (base 16)		TFE
 				Lenina
 				Perm    614068
 				RU
+
+70-B3-D5   (hex)		Siemens Industry Software Inc.
+3FE000-3FEFFF     (base 16)		Siemens Industry Software Inc.
+				46897 Bayside Parkway
+				Fremont  CA  94538
+				US
