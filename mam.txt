@@ -40132,3 +40132,9 @@ B00000-BFFFFF     (base 16)		Henan Yuxin Precision Technology Co.,Ltd
 				Building No.5,intersection of Xingang Avenue and Rutu Road, Zhengzhou Airpor District, Henan
 				zhengzhou  Henan  451162
 				CN
+
+B0-C5-93   (hex)		Ganzhou Lingganxin Technology Co., Ltd.
+600000-6FFFFF     (base 16)		Ganzhou Lingganxin Technology Co., Ltd.
+				Workshop No.1, Jiangxi Hongyaoda Communication Co., Ltd., No.66 Jiangao Road, Hubian Town, Ganzhou Economic and Technological Development Zone
+				Ganzhou  Jiangxi  341000
+				CN

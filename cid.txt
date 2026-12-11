@@ -560,14 +560,14 @@ CAA527                        (base 16)                     Bobi
                                                             Bondy    93140                               
                                                             FR                                           
 
-3A-A3-F8                      (hex)                         IEEE 802.1 Working Group                     
-3AA3F8                        (base 16)                     IEEE 802.1 Working Group                     
+FA-94-F1                      (hex)                         IEEE 802.1 Working Group                     
+FA94F1                        (base 16)                     IEEE 802.1 Working Group                     
                                                              IEEE 802.1 Chair, c/o RAC Administrator, IEEE
                                                             Piscataway  NJ  08554                        
                                                             US                                           
 
-FA-94-F1                      (hex)                         IEEE 802.1 Working Group                     
-FA94F1                        (base 16)                     IEEE 802.1 Working Group                     
+3A-A3-F8                      (hex)                         IEEE 802.1 Working Group                     
+3AA3F8                        (base 16)                     IEEE 802.1 Working Group                     
                                                              IEEE 802.1 Chair, c/o RAC Administrator, IEEE
                                                             Piscataway  NJ  08554                        
                                                             US                                           
@@ -1141,6 +1141,12 @@ FA3BC6                        (base 16)                     Shenzhen K&D Technol
                                                             Rm. 4108, Chang Fu Jin Mao Bldg.No.5 Shihua Rd., Fubao St., Futian Dist.
                                                             Shenzhen  Guangdong  518045                  
                                                             CN                                           
+
+9A-13-B1                      (hex)                         Newracom Inc.                                
+9A13B1                        (base 16)                     Newracom Inc.                                
+                                                            505 Technology Dr., Suite 100                
+                                                            Irvine  CA  92618                            
+                                                            US                                           
 
 8A-7D-B3                      (hex)                         Evolv Technology, Inc.                       
 8A7DB3                        (base 16)                     Evolv Technology, Inc.                       

@@ -8765,6 +8765,24 @@ EDE000-EDEFFF     (base 16)		Immutable Synergy
 				Fremont  CA  94538
 				US
 
+8C-1F-64   (hex)		ATrack Technology Inc.
+71E000-71EFFF     (base 16)		ATrack Technology Inc.
+				6F., No. 539, Tanmei St., Neihu Dist., Taipei City 114044 , Taiwan (R.O.C.)
+				Taipei    114044
+				TW
+
+8C-1F-64   (hex)		SURUGA SEIKI CO.,LTD.
+788000-788FFF     (base 16)		SURUGA SEIKI CO.,LTD.
+				505, Nanatsushinya, Shimizu-kuShizuoka-shi Shizuoka 424-8566JP
+				Shizuoka    424-8566
+				JP
+
+8C-1F-64   (hex)		SEVENSTAX GmbH
+2BD000-2BDFFF     (base 16)		SEVENSTAX GmbH
+				Günther-Wagner-Allee 19
+				Hannover  Niedersachsen  30177
+				DE
+
 8C-1F-64   (hex)		Jacobs Technology, Inc.
 A98000-A98FFF     (base 16)		Jacobs Technology, Inc.
 				7765 Old Telegraph Road
@@ -26402,6 +26420,24 @@ F00000-F00FFF     (base 16)		GVision Italia S.r.l.
 				Mölnlycke    SE-435 33
 				SE
 
+8C-1F-64   (hex)		Di-Nikko Engineering Co., Ltd.
+632000-632FFF     (base 16)		Di-Nikko Engineering Co., Ltd.
+				697-1, Nemuro
+				Nikko  Tochigi  3212342
+				JP
+
+8C-1F-64   (hex)		HEMONA ELECTROACOUSTICS PRIVATE LIMITED
+E84000-E84FFF     (base 16)		HEMONA ELECTROACOUSTICS PRIVATE LIMITED
+				PLOT NO 4R S NO 561 P1TALGAJARDA
+				MAHUVA  Gujarat  364290
+				IN
+
+8C-1F-64   (hex)		Jonas services, s.r.o.
+EF7000-EF7FFF     (base 16)		Jonas services, s.r.o.
+				Bořivojova 878/35
+				Praha 3    13000
+				CZ
+
 8C-1F-64   (hex)		Flow Power
 82B000-82BFFF     (base 16)		Flow Power
 				Suite 2, Level 3, 18 - 20 York St
@@ -35183,6 +35219,18 @@ A37000-A37FFF     (base 16)		Superb Optotronics Ltd.
 				LLÍRIA   Valencia  46160 
 				ES
 
+8C-1F-64   (hex)		European Engineering & Consultancy Ltd
+339000-339FFF     (base 16)		European Engineering & Consultancy Ltd
+				European Engineering & Consultancy Limited1 Princess CourtHorace Road
+				Kingston upon Thames  Surrey  KT1 2SL
+				GB
+
+8C-1F-64   (hex)		MB connect line GmbH
+C3C000-C3CFFF     (base 16)		MB connect line GmbH
+				Winnettener Strasse 6
+				Dinkelsbuehl  Bavaria  91550
+				DE
+
 8C-1F-64   (hex)		Mobileye
 D63000-D63FFF     (base 16)		Mobileye
 				13 Hartom st.
@@ -43891,6 +43939,12 @@ CDE000-CDEFFF     (base 16)		TFE
 
 70-B3-D5   (hex)		Siemens Industry Software Inc.
 3FE000-3FEFFF     (base 16)		Siemens Industry Software Inc.
+				46897 Bayside Parkway
+				Fremont  CA  94538
+				US
+
+8C-1F-64   (hex)		Siemens Industry Software Inc.
+EE4000-EE4FFF     (base 16)		Siemens Industry Software Inc.
 				46897 Bayside Parkway
 				Fremont  CA  94538
 				US
