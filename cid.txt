@@ -284,6 +284,12 @@ DA1497                        (base 16)                     PDQ Industries LLC
                                                             Lancaster  PA  17603                         
                                                             US                                           
 
+5A-30-C3                      (hex)                         Wuxi Micro Innovation Integrated Circuit Design Co., Ltd
+5A30C3                        (base 16)                     Wuxi Micro Innovation Integrated Circuit Design Co., Ltd
+                                                            12th Floor A3 Building, No. 777, West Jianzhu Road, Binhu District, Wuxi City, Jiangsu Province
+                                                            Jiangsu    214028                            
+                                                            CN                                           
+
 CA-C2-76                      (hex)                         Saab Seaeye Ltd                              
 CAC276                        (base 16)                     Saab Seaeye Ltd                              
                                                             20 Brunel Way                                
@@ -560,14 +566,14 @@ CAA527                        (base 16)                     Bobi
                                                             Bondy    93140                               
                                                             FR                                           
 
-FA-94-F1                      (hex)                         IEEE 802.1 Working Group                     
-FA94F1                        (base 16)                     IEEE 802.1 Working Group                     
+3A-A3-F8                      (hex)                         IEEE 802.1 Working Group                     
+3AA3F8                        (base 16)                     IEEE 802.1 Working Group                     
                                                              IEEE 802.1 Chair, c/o RAC Administrator, IEEE
                                                             Piscataway  NJ  08554                        
                                                             US                                           
 
-3A-A3-F8                      (hex)                         IEEE 802.1 Working Group                     
-3AA3F8                        (base 16)                     IEEE 802.1 Working Group                     
+FA-94-F1                      (hex)                         IEEE 802.1 Working Group                     
+FA94F1                        (base 16)                     IEEE 802.1 Working Group                     
                                                              IEEE 802.1 Chair, c/o RAC Administrator, IEEE
                                                             Piscataway  NJ  08554                        
                                                             US                                           

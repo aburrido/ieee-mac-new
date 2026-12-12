@@ -97397,6 +97397,12 @@ F807AF     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
 				Irving  TX  75063
 				US
 
+FC-A2-3A   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
+FCA23A     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
+				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
+				Huizhou  Guangdong  516025
+				CN
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -243750,4 +243756,10 @@ E8-2F-C6   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
 E82FC6     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
 				Chengdu  Sichuan  611330
+				CN
+
+74-5F-12   (hex)		WUXI FUNIDE DIGITAL CO.,LTD
+745F12     (base 16)		WUXI FUNIDE DIGITAL CO.,LTD
+				No.55 Youshen Road, Yunlin Street, Xishan District
+				WUXI  JIANGSU  214101
 				CN

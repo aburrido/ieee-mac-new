@@ -8771,17 +8771,17 @@ EDE000-EDEFFF     (base 16)		Immutable Synergy
 				Taipei    114044
 				TW
 
-8C-1F-64   (hex)		SURUGA SEIKI CO.,LTD.
-788000-788FFF     (base 16)		SURUGA SEIKI CO.,LTD.
-				505, Nanatsushinya, Shimizu-kuShizuoka-shi Shizuoka 424-8566JP
-				Shizuoka    424-8566
-				JP
-
 8C-1F-64   (hex)		SEVENSTAX GmbH
 2BD000-2BDFFF     (base 16)		SEVENSTAX GmbH
 				Günther-Wagner-Allee 19
 				Hannover  Niedersachsen  30177
 				DE
+
+8C-1F-64   (hex)		SURUGA SEIKI CO.,LTD.
+788000-788FFF     (base 16)		SURUGA SEIKI CO.,LTD.
+				505, Nanatsushinya, Shimizu-kuShizuoka-shi Shizuoka 424-8566JP
+				Shizuoka    424-8566
+				JP
 
 8C-1F-64   (hex)		Jacobs Technology, Inc.
 A98000-A98FFF     (base 16)		Jacobs Technology, Inc.
@@ -17615,6 +17615,12 @@ D6E000-D6EFFF     (base 16)		Mobile Technologies Inc
 				Mölnlycke    SE-435 33
 				SE
 
+8C-1F-64   (hex)		SpinDrive Oy
+717000-717FFF     (base 16)		SpinDrive Oy
+				Laserkatu 6
+				Lappeenranta    53850
+				FI
+
 8C-1F-64   (hex)		Vision Systems Safety Tech
 E6F000-E6FFFF     (base 16)		Vision Systems Safety Tech
 				5 Chemin de Chiradie
@@ -26438,6 +26444,12 @@ EF7000-EF7FFF     (base 16)		Jonas services, s.r.o.
 				Praha 3    13000
 				CZ
 
+8C-1F-64   (hex)		CONTROL SYSTEMS Srl
+52F000-52FFFF     (base 16)		CONTROL SYSTEMS Srl
+				Via del Brolo, 14
+				Cremona  CR  26100
+				IT
+
 8C-1F-64   (hex)		Flow Power
 82B000-82BFFF     (base 16)		Flow Power
 				Suite 2, Level 3, 18 - 20 York St
@@ -35231,6 +35243,12 @@ C3C000-C3CFFF     (base 16)		MB connect line GmbH
 				Dinkelsbuehl  Bavaria  91550
 				DE
 
+8C-1F-64   (hex)		Condor Elektronik Scharco GmbH
+5A5000-5A5FFF     (base 16)		Condor Elektronik Scharco GmbH
+				Tilsiter Str. 8
+				Wuppertal    42277
+				DE
+
 8C-1F-64   (hex)		Mobileye
 D63000-D63FFF     (base 16)		Mobileye
 				13 Hartom st.
@@ -43937,14 +43955,14 @@ CDE000-CDEFFF     (base 16)		TFE
 				Perm    614068
 				RU
 
-70-B3-D5   (hex)		Siemens Industry Software Inc.
-3FE000-3FEFFF     (base 16)		Siemens Industry Software Inc.
+8C-1F-64   (hex)		Siemens Industry Software Inc.
+EE4000-EE4FFF     (base 16)		Siemens Industry Software Inc.
 				46897 Bayside Parkway
 				Fremont  CA  94538
 				US
 
-8C-1F-64   (hex)		Siemens Industry Software Inc.
-EE4000-EE4FFF     (base 16)		Siemens Industry Software Inc.
+70-B3-D5   (hex)		Siemens Industry Software Inc.
+3FE000-3FEFFF     (base 16)		Siemens Industry Software Inc.
 				46897 Bayside Parkway
 				Fremont  CA  94538
 				US

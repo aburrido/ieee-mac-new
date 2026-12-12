@@ -24026,6 +24026,12 @@ B0-C5-93   (hex)		MB SRL
 				Alba  CN  12051
 				IT
 
+B0-C5-93   (hex)		HighFinesse Laser and Electronic Systems GmbH
+E00000-EFFFFF     (base 16)		HighFinesse Laser and Electronic Systems GmbH
+				Neckarsulmer Straße 5
+				Tübingen    72072
+				DE
+
 D0-14-11   (hex)		P.B. Elettronica srl
 100000-1FFFFF     (base 16)		P.B. Elettronica srl
 				Via Santorelli, 8
