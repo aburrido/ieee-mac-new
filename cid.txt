@@ -566,14 +566,14 @@ CAA527                        (base 16)                     Bobi
                                                             Bondy    93140                               
                                                             FR                                           
 
-FA-94-F1                      (hex)                         IEEE 802.1 Working Group                     
-FA94F1                        (base 16)                     IEEE 802.1 Working Group                     
+3A-A3-F8                      (hex)                         IEEE 802.1 Working Group                     
+3AA3F8                        (base 16)                     IEEE 802.1 Working Group                     
                                                              IEEE 802.1 Chair, c/o RAC Administrator, IEEE
                                                             Piscataway  NJ  08554                        
                                                             US                                           
 
-3A-A3-F8                      (hex)                         IEEE 802.1 Working Group                     
-3AA3F8                        (base 16)                     IEEE 802.1 Working Group                     
+FA-94-F1                      (hex)                         IEEE 802.1 Working Group                     
+FA94F1                        (base 16)                     IEEE 802.1 Working Group                     
                                                              IEEE 802.1 Chair, c/o RAC Administrator, IEEE
                                                             Piscataway  NJ  08554                        
                                                             US                                           
@@ -920,12 +920,6 @@ BA6312                        (base 16)                     IDTECK
                                                             Sakai City  Osaka  590-8522                  
                                                             JP                                           
 
-8A-94-AD                      (hex)                         Nexgen A/S                                   
-8A94AD                        (base 16)                     Nexgen A/S                                   
-                                                            Tvinggårdsvej 1 Skuderløse                   
-                                                            Haslev    4690                               
-                                                            DK                                           
-
 3A-72-C2                      (hex)                         HUAWEI TECHNOLOGIES CO.,LTD                  
 3A72C2                        (base 16)                     HUAWEI TECHNOLOGIES CO.,LTD                  
                                                             No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -1153,6 +1147,12 @@ FA3BC6                        (base 16)                     Shenzhen K&D Technol
                                                             505 Technology Dr., Suite 100                
                                                             Irvine  CA  92618                            
                                                             US                                           
+
+8A-94-AD                      (hex)                         Nexgen A/S                                   
+8A94AD                        (base 16)                     Nexgen A/S                                   
+                                                            Gydevang 2A                                  
+                                                            Allerød    3450                              
+                                                            DK                                           
 
 8A-7D-B3                      (hex)                         Evolv Technology, Inc.                       
 8A7DB3                        (base 16)                     Evolv Technology, Inc.                       
