@@ -590,6 +590,12 @@ EA2ADB                        (base 16)                     University of Stuttg
                                                             Seidenstr. 36   Stuttgart  70174             
                                                             DE                                           
 
+CA-DB-11                      (hex)                         bluedotlink                                  
+CADB11                        (base 16)                     bluedotlink                                  
+                                                            261, Techno 2-ro, Youseong-gu, Daejeon, Korea
+                                                            Daejeon  Youseong-gu  344026                 
+                                                            KR                                           
+
 8A-85-2E                      (hex)                         Kampr Systems                                
 8A852E                        (base 16)                     Kampr Systems                                
                                                             2047 Kings Lane                              

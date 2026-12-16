@@ -8129,6 +8129,12 @@ C00000-CFFFFF     (base 16)		ESAVVO INTERNATIONAL LIMITED
 				Hong Kong    000000
 				HK
 
+44-75-4C   (hex)		Triorail Bahnfunk GmbH
+300000-3FFFFF     (base 16)		Triorail Bahnfunk GmbH
+				Luitpoldstr. 2a
+				Pfaffenhofen an der Ilm    85276
+				DE
+
 B8-4C-87   (hex)		Shenzhen Link-all Technology Co., Ltd
 300000-3FFFFF     (base 16)		Shenzhen Link-all Technology Co., Ltd
 				Floor 5th, Block 9th, Sunny Industrial Zone, Xili Town, Nanshan District, Shenzhen, China 
@@ -15790,6 +15796,12 @@ D00000-DFFFFF     (base 16)		AMKmotion GmbH + Co. KG
 				Room 805-C51, Qianhai Xiangbin Building, No. 18 Free Trade West Street, Nanshan Subdistrict, Qianhai Shenzhen-Hong Kong Cooperation Zone
 				Shenzhen  Guangdong  518054
 				CN
+
+44-75-4C   (hex)		Zenali Innovative Technologies Private Limted
+200000-2FFFFF     (base 16)		Zenali Innovative Technologies Private Limted
+				BHIVE Platinum Old Airport Road Campus Indiranagar, HAL Old Airport RdHAL 2nd Stage, Stage 2, Kodihalli
+				Bangalore  Karnataka  560008
+				IN
 
 B8-4C-87   (hex)		Altronix , Corp
 A00000-AFFFFF     (base 16)		Altronix , Corp
@@ -24037,6 +24049,12 @@ E00000-EFFFFF     (base 16)		HighFinesse Laser and Electronic Systems GmbH
 				Neckarsulmer Straße 5
 				Tübingen    72072
 				DE
+
+44-75-4C   (hex)		Fasetto, Inc
+100000-1FFFFF     (base 16)		Fasetto, Inc
+				8175 E Evans Rd, #14365
+				Scottsdale  AZ  85267
+				US
 
 D0-14-11   (hex)		P.B. Elettronica srl
 100000-1FFFFF     (base 16)		P.B. Elettronica srl
@@ -40163,12 +40181,6 @@ B00000-BFFFFF     (base 16)		Henan Yuxin Precision Technology Co.,Ltd
 				zhengzhou  Henan  451162
 				CN
 
-B0-C5-93   (hex)		Ganzhou Lingganxin Technology Co., Ltd.
-600000-6FFFFF     (base 16)		Ganzhou Lingganxin Technology Co., Ltd.
-				Workshop No.1, Jiangxi Hongyaoda Communication Co., Ltd., No.66 Jiangao Road, Hubian Town, Ganzhou Economic and Technological Development Zone
-				Ganzhou  Jiangxi  341000
-				CN
-
 44-75-4C   (hex)		Witine Limited
 C00000-CFFFFF     (base 16)		Witine Limited
 				Council Offices, London Road
@@ -40191,4 +40203,10 @@ B00000-BFFFFF     (base 16)		BAIRY KOREA Co.,Ltd.
 000000-0FFFFF     (base 16)		Guangzhou Felicity Solar Technology Co., Ltd
 				(Airport Baiyun)No.2, 4, 6, 8, 10, and 12 Donghua Huaye Road, Renhe Town, Baiyun District, Guangzhou, Guangdong, P. R. China
 				guangzhou  guangdong  510000
+				CN
+
+B0-C5-93   (hex)		Ganzhou Lingganxin Technology Co., Ltd.
+600000-6FFFFF     (base 16)		Ganzhou Lingganxin Technology Co., Ltd.
+				Workshop No.1, Jiangxi Hongyaoda Communication Co., Ltd., No.66 Jiangao Road, Hubian Town, Ganzhou Economic and Technological Development Zone
+				Ganzhou  Jiangxi  341000
 				CN
