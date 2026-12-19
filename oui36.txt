@@ -17633,6 +17633,12 @@ D6E000-D6EFFF     (base 16)		Mobile Technologies Inc
 				Lappeenranta    53850
 				FI
 
+8C-1F-64   (hex)		TimeMachines Inc.
+004000-004FFF     (base 16)		TimeMachines Inc.
+				300 S 68th Street Place, Suite 100
+				Lincoln  NE  68510
+				US
+
 8C-1F-64   (hex)		Hyperion Hybrid Imaging Systems GmbH
 0FC000-0FCFFF     (base 16)		Hyperion Hybrid Imaging Systems GmbH
 				Forckenbeckstr. 66
@@ -26474,12 +26480,6 @@ EF7000-EF7FFF     (base 16)		Jonas services, s.r.o.
 				Cremona  CR  26100
 				IT
 
-8C-1F-64   (hex)		Visioncore
-93D000-93DFFF     (base 16)		Visioncore
-				3, Innovalley-ro, Dong-gu
-				Daegu    41059
-				KR
-
 8C-1F-64   (hex)		Nexwave Networks OU
 F85000-F85FFF     (base 16)		Nexwave Networks OU
 				Päevalille tn 6-15, Haabersti linnaosa
@@ -26491,6 +26491,18 @@ BEC000-BECFFF     (base 16)		Brandeis Technologies s.r.o
 				Vyletni 2307
 				Brandys nad Labem    25001
 				CZ
+
+8C-1F-64   (hex)		BEC TECHNOLOGIES INC.TAIWAN BRANCH
+E44000-E44FFF     (base 16)		BEC TECHNOLOGIES INC.TAIWAN BRANCH
+				8F-1, No.192, Sec.2, Zhongxing Rd., Xindian Dist.
+				New Taipei City    231
+				TW
+
+8C-1F-64   (hex)		Visioncore
+93D000-93DFFF     (base 16)		Visioncore
+				3, Innovalley-ro, Dong-gu
+				Daegu    41059
+				KR
 
 8C-1F-64   (hex)		Flow Power
 82B000-82BFFF     (base 16)		Flow Power
@@ -35291,6 +35303,12 @@ C3C000-C3CFFF     (base 16)		MB connect line GmbH
 				Wuppertal    42277
 				DE
 
+8C-1F-64   (hex)		Shenzhen Invincible Four Season Technology Co., Ltd
+F07000-F07FFF     (base 16)		Shenzhen Invincible Four Season Technology Co., Ltd
+				F4, Building D, Qingchuangcheng, Pinkexiaozhen, Zhangkeng community, Minzhi Town, Longhua District
+				Shenzhen  Guangdong  518000
+				CN
+
 8C-1F-64   (hex)		Mobileye
 D63000-D63FFF     (base 16)		Mobileye
 				13 Hartom st.
@@ -44026,3 +44044,9 @@ EE4000-EE4FFF     (base 16)		Siemens Industry Software Inc.
 				Kleine Tocht 32
 				Zaandam    1507CA
 				NL
+
+8C-1F-64   (hex)		JEAN LUTZ SA
+C4B000-C4BFFF     (base 16)		JEAN LUTZ SA
+				2 rue du Forbeth
+				Jurançon  Aquitaine - FR  64110
+				FR
