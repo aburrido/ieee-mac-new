@@ -24080,6 +24080,12 @@ DC-39-18   (hex)		Spectrum Camera Solutions
 				Scottsdale  AZ  85267
 				US
 
+DC-39-18   (hex)		TIKMANY TELESYSTEMS PVT LTD
+500000-5FFFFF     (base 16)		TIKMANY TELESYSTEMS PVT LTD
+				8C ALIPORE ROAD, 3RD FLOOR 
+				KOLKATA  WEST BENGAL  700027
+				IN
+
 D0-14-11   (hex)		P.B. Elettronica srl
 100000-1FFFFF     (base 16)		P.B. Elettronica srl
 				Via Santorelli, 8
