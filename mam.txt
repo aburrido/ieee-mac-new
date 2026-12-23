@@ -32087,6 +32087,12 @@ DC-39-18   (hex)		DEBIX TECHNOLOGY INC
 				Las Vegas    89113
 				US
 
+DC-39-18   (hex)		SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.
+B00000-BFFFFF     (base 16)		SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.
+				6F Floor, Overseas Factory, Skyworth Technology Industrial Park, Tangtou Community, Shiyan Street, Bao'an District
+				Shenzhen  Guangdong  518000
+				CN
+
 C8-5C-E2   (hex)		Fela Management AG 
 000000-0FFFFF     (base 16)		Fela Management AG 
 				Basadingerstrasse 18
@@ -40283,14 +40289,14 @@ B00000-BFFFFF     (base 16)		BAIRY KOREA Co.,Ltd.
 				guangzhou  guangdong  510000
 				CN
 
-44-75-4C   (hex)		Shenzhen Xiaohu Xingtong Technology Co., Ltd.
-900000-9FFFFF     (base 16)		Shenzhen Xiaohu Xingtong Technology Co., Ltd.
-				Room 1209, Building 2B, Yichuang International Center, No. 8 Golf Avenue, Guangpei Community, Guanlan Subdistrict, Longhua District
-				Shenzhen  Guangdong  518110
-				CN
-
 DC-39-18   (hex)		CoolPoint Co., Ltd.
 700000-7FFFFF     (base 16)		CoolPoint Co., Ltd.
 				201-34, 2nd Floor, 83, Gasan digital 1-ro, Geumcheon-gu
 				Seoul  Seoul  08589
 				KR
+
+44-75-4C   (hex)		Shenzhen Xiaohu Xingtong Technology Co., Ltd.
+900000-9FFFFF     (base 16)		Shenzhen Xiaohu Xingtong Technology Co., Ltd.
+				Room 1209, Building 2B, Yichuang International Center, No. 8 Golf Avenue, Guangpei Community, Guanlan Subdistrict, Longhua District
+				Shenzhen  Guangdong  518110
+				CN
